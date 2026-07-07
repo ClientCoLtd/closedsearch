@@ -93,7 +93,7 @@ dependencies {
   runtimeOnly "io.opentelemetry:opentelemetry-api:1.47.0"
   runtimeOnly "io.opentelemetry:opentelemetry-context:1.47.0"
   runtimeOnly "com.google.api.grpc:proto-google-cloud-storage-v2:2.60.0"
-  runtimeOnly "io.grpc:grpc-api:1.71.0"
+  runtimeOnly "io.grpc:grpc-api:1.82.1"
 
   testImplementation project(':test:fixtures:gcs-fixture')
   testFipsRuntimeOnly "org.bouncycastle:bc-fips:${versions.bouncycastle_jce}"
